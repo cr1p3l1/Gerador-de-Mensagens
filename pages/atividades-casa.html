@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atividades para Casa</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+  <div class="container">
+    <div class="header">
+      <a href="../index.html" class="btn-voltar">← Voltar</a>
+      <h1>Atividades para Casa</h1>
+      <button id="btn-tema" class="btn-secondary">🌓 Alternar Tema</button>
+    </div>
+
+    <label for="modulo">Selecione um módulo:</label>
+   <select id="modulo">
+  <option value="">Selecione um módulo...</option>
+  <option value="exploracaoDigital">Exploração Digital Essencial</option>
+  <option value="futuroDigital">Futuro Digital: Dominando a Tecnologia</option>
+  <option value="menteLivre">Mente Livre: Exercícios Cognitivos</option>
+  <option value="desafioCerebral">Desafio Cerebral: Potencialize Sua Mente</option>
+  <option value="cliqueCriativo">Clique Criativo: Desvendando a Fotografia</option>
+  <option value="tecerSonhos">Tecer Sonhos: A Arte do Crochê</option>
+  <option value="saborCriativo">Jornada Culinária Criativa</option>
+  <option value="verdeUrbano">Verde Urbano: Cultivo Consciente</option>
+  <option value="ritmoEmocao">Ritmo e Emoção: A Linguagem do Corpo</option>
+  <option value="telaDigital">A Tela Digital: Desenho e Pintura</option>
+  <option value="bolsoInteligente">Bolso Inteligente: Finanças para Todos</option>
+  <option value="corpoEmMovimento">Corpo em Movimento: Atividade para a Vida</option>
+  <option value="performanceTotal">Performance Total: Desafios Físicos</option>
+  <option value="pratoSaudavel">O Prato Saudável: Nutrição para o Bem</option>
+  <option value="redeDeConexoes">Rede de Conexões: Redes Sociais</option>
+  <option value="viagemVirtual">Viagem Virtual: Explorando o Mundo em Casa</option>
+  <option value="cantosDaAlma">Cantos da Alma: Coral Comunitário</option>
+</select>
+
+    <div id="aulas-container" class="aulas-container">
+      <p style="grid-column: 1 / -1; text-align: center; color: #888; margin: 20px;">
+        Escolha um módulo acima!
+      </p>
+    </div>
+
+    <div class="btn-group">
+      <button id="btn-gerar" onclick="gerarMensagem()">📝 Gerar Mensagem</button>
+      <button class="btn-secondary" onclick="copiarMensagem()">📋 Copiar Mensagem</button>
+      <button class="btn-tertiary" onclick="limparMensagem()">🧹 Limpar Mensagem</button>
+    </div>
+
+    <div id="mensagem-container" class="mensagem-container">
+      <textarea id="mensagem" placeholder="Sua mensagem será gerada aqui..." readonly></textarea>
+    </div>
+  </div>
+
+  <script src="../js/common.js"></script>
+  <script src="../js/atividades-casa.js"></script>
+</body>
+
+</html>

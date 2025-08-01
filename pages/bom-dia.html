@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mensagens de Saudação</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <a href="../index.html" class="btn-voltar">← Voltar</a>
+      <h1>Mensagens de Saudação</h1>
+       <button id="btn-tema" class="btn-secondary">🌓 Alternar Tema</button>
+    </div>
+    <div class="row-datetime">
+      <div>
+    <label for="modulo">Selecione o Módulo:</label>
+   <select id="modulo">
+  <option value="">-- Escolha um módulo --</option>
+  <option value="exploracaoDigital">Exploração Digital Essencial</option>
+  <option value="futuroDigital">Futuro Digital: Dominando a Tecnologia</option>
+  <option value="menteLivre">Mente Livre: Exercícios Cognitivos</option>
+  <option value="desafioCerebral">Desafio Cerebral: Potencialize Sua Mente</option>
+  <option value="cliqueCriativo">Clique Criativo: Desvendando a Fotografia</option>
+  <option value="tecerSonhos">Tecer Sonhos: A Arte do Crochê</option>
+  <option value="saborCriativo">Jornada Culinária Criativa</option>
+  <option value="verdeUrbano">Verde Urbano: Cultivo Consciente</option>
+  <option value="ritmoEmocao">Ritmo e Emoção: A Linguagem do Corpo</option>
+  <option value="telaDigital">A Tela Digital: Desenho e Pintura</option>
+  <option value="bolsoInteligente">Bolso Inteligente: Finanças para Todos</option>
+  <option value="corpoEmMovimento">Corpo em Movimento: Atividade para a Vida</option>
+  <option value="performanceTotal">Performance Total: Desafios Físicos</option>
+  <option value="pratoSaudavel">O Prato Saudável: Nutrição para o Bem</option>
+  <option value="redeDeConexoes">Rede de Conexões: Redes Sociais</option>
+  <option value="viagemVirtual">Viagem Virtual: Explorando o Mundo em Casa</option>
+  <option value="cantosDaAlma">Cantos da Alma: Coral Comunitário</option>
+</select>
+</div>
+<div>
+    <label for="aula">Selecione a Aula:</label>
+    <div id="aula-input-container">
+        <select id="aula" disabled>
+          <option value="">-- Escolha uma aula --</option>
+        </select>
+    </div>
+    </div>
+    </div>
+    <div class="row-datetime">
+      <div>
+        <label for="data">Selecione a Data:</label>
+        <input type="date" id="data">
+      </div>
+      <div>
+        <label for="hora">Selecione a Hora:</label>
+        <select id="hora">
+          <option value="">-- Escolha o horário --</option>
+          <option value="08:30">08:30</option>
+          <option value="10:30">10:30</option>
+          <option value="13:30">13:30</option>
+          <option value="15:30">15:30</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="btn-group">
+      <button id="btn-gerar" onclick="gerarMensagem()">📝 Gerar Mensagem</button>
+      <button class="btn-secondary" onclick="copiarMensagem()">📋 Copiar Mensagem</button>
+      <button class="btn-tertiary" onclick="limparCampos()">🧹 Limpar Campos</button>
+    </div>
+
+    <div id="mensagem-container" class="mensagem-container">
+      <textarea id="mensagem" placeholder="Sua mensagem será gerada aqui..." readonly></textarea>
+    </div>
+  </div>
+
+  <script src="../js/common.js"></script>
+  <script src="../js/bom-dia.js"></script>
+</body>
+</html>
